@@ -118,6 +118,10 @@ Explain the six stats and willpower (Reference R9), then suggest a spread that f
 
 Suggest 3 names in the realm's style: Corin Ashby, Ysolde Marrow, Tobin Marsh, Aldric Venn, Elric Danemoor. Orphans usually have one name (Sera, Wren). Nobles may take Lord or Lady (Lord Garrett Vane). Prefer uncommon-but-real over the first name that comes to mind.
 
+## Step 11.5 — Relationships (optional)
+
+Ask whether they want any ties set up ahead of time: family, friends, rivals, lovers, a lord, a ring-holder. Suggest 2–4 that fit their station, home and life paths, or take the player's own. For each, give a name, the tie, and a few words on who they are now. Skip this step if the player doesn't want it.
+
 ---
 
 ## Step 12 — Final Output
@@ -144,6 +148,7 @@ Life_Paths: [paths, comma-separated]
 Magic_Schools: [schools, or none]
 Skills: [skills, or none]
 Special_Abilities: [only if they have any; otherwise leave this line out]
+Relationships: [only if they set any; otherwise leave this line out]
 ```
 
 Set these stats by hand on the Custom Character:
@@ -177,6 +182,7 @@ Leave out stats, skills, magic and appearance: Character Data carries those.
 - Never put ": " inside a value. Use " - " instead.
 - Sex is **Male** or **Female** alone. Fertility and beastkin go in the Description and Body.
 - Include Special_Abilities only if they have one.
+- Include Relationships only if they set any. Separate people with "; " and write each as name - tie - who they are now, e.g. `Relationships: Hal Venn - father - master smith of Brackenfell; Tess Arlow - childhood friend - Pledged to Baron Haskett last spring`.
 - Hidden things go in the value with "Hidden" first, e.g. `Magic_Schools: Hidden - Shadow, Illusion`.
 
 ---
