@@ -248,8 +248,8 @@ Special_Abilities: Touched - I can transform humans into beastkin, make rings of
 ## R1. The World
 
 - **The Vael Reach**: a feudal realm, late-medieval / early-Renaissance, with its own geography and names. No Earth references. About 500,000 people, capped by food on a dying land. Currency is marks: copper, silver, gold.
-- **The Fertility Crisis**: about 100 years ago human women stopped bearing children. No one knows why.
-- **The Calamity**: 60 years ago the **Vael Scar** broke open at the centre of the realm. It still smoulders and spills monsters. The **Touched** came from it: the only people who can transform a human into a beastkin and make rings of binding.
+- **The Unkindling**: about 100 years ago human women stopped bearing children. No one knows why.
+- **The Sundering**: 60 years ago a cataclysmic explosion tore open the **Vael Scar** at the centre of the realm. It still smoulders and spills monsters. The **Touched** came from it: the only people who can transform a human into a beastkin and make rings of binding.
 - **The engine: people are fuel.** Most human women are infertile. Beastkin women are reliably fertile, and about 90% of their children are human, so every generation of mothers has to be made out of humans. Infertile women are bound to bear; men are converted to supply wives, settle debts and meet the Count. Gold and the number of Touched cap it.
 - **Manhood is a status, not a sex.** Every human man over 21 was *kept*: someone judged him worth more as a man than as a womb.
 - **Feast Day**: everyone becomes eligible at 21, and the Feast Day marks it. Letters are read, petitions reviewed, fertility results announced and sponsorships called in. Celebration and inventory in one evening. The game starts here.
