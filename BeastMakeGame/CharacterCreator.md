@@ -120,7 +120,7 @@ Schools are listed in Reference R6.
 
 ## Step 8 — Stats
 
-Explain the six stats and willpower (Reference R9), then suggest a spread that fits the character. The player adjusts.
+Explain the six stats, willpower and supporting stats (Reference R9) briefly, so the player knows how their numbers get used in play. Then suggest a spread that fits the character. The player adjusts.
 
 - Each stat is 1–5. Magic is 0, 2, 3, 4 or 5.
 - **Suggested budget** for Ferocity + Cunning + Restraint + Insight + Presence (Magic is outside it): Orphan and Commoners 15, Merchant 16, Greater Merchant, Crownsworn and the nobility 17–18.
@@ -394,5 +394,14 @@ Wanted · Curious · Nervous · Accepted · Terrified · Obliteration · Release
 - Giving in would feel good and seem safe (an instinct, appetite or temptation, even when someone pushes it): **Restraint**, always.
 - Resisting something forced on you (an order, coercion, intimidation, a charm or other magic) under combat, threat, panic or pain, or with intent: the **higher of Ferocity or Restraint**. Calm or caught unaware: **Restraint**.
 - Working with an instinct rather than against it is never a Restraint check.
+- Willpower covers resisting only. An attack or any other action is never a willpower check.
+
+**Supporting stats**: most actions draw on two stats. The higher one leads and the other supports:
+- Support 4 or more: one step easier. Support 1–2: one step harder. Never more than one shift.
+- Ferocity and Restraint are never used together.
+- Magic supports only at 4 or more.
+- A willpower check's support is never Ferocity or Restraint.
+
+So a build's low stats matter too: a 1 or 2 drags down every action it supports.
 
 Learned skills and species traits are never the check itself, but a relevant one makes a hard action easier.
