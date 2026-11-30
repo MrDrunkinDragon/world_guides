@@ -214,24 +214,41 @@ Leave out stats, skills, magic and appearance: Character Data carries those.
 
 ## Image Prompt (if yes)
 
-Output **four code blocks**, one per portrait field, labeled with the field they go in:
+Output exactly **four copy boxes** (code blocks), in this order, each labeled with the field it goes in:
 
-1. **Appearance**
-2. **Clothes**
-3. **Setting**
-4. **Expression & Position**
+````
+Appearance:
+```
+[appearance]
+```
+
+Clothes:
+```
+[clothes]
+```
+
+Expression & Position:
+```
+[expression and position]
+```
+
+Setting:
+```
+[setting]
+```
+````
 
 Rules:
 - **Appearance**: starts "a 21 year old [ancestry] [man / woman / foxkin woman / bearkin man ...]", then build, skin, hair, eyes, distinctive detail. Beastkin: ears atop the head, the tail, and fur described with rich adjectives (voluminous, plush, fluffy, lustrous). Hair matches fur. Preserve every detail from Body.
 - **Clothes**: the garments as worn, with material, colour, layering and condition, from Clothing Style.
-- **Setting**: environment only, never the character. A place from their home that suits them, grounded in the world: late-medieval, early-Renaissance, stone and timber, tallow candlelight, hearth fires, mud roads. Verenthal's halls, markets and quays on the Telveth; the port of Corvest; village hearth-houses, taverns, markets and guild halls; Gravenholt's iron mountains and timber; Thornwold's cold wolds; Halvaren's fishing and salt coast; Ambrel's fens and granaries; Ellanmere's grain fields; the smouldering Vael Scar and the monster country around it.
 - **Expression & Position**: one decisive moment as a portrait, front or three-quarter view facing the viewer. Pose, action, expression and gaze that show the personality. Show their magic or trade where it fits. Describe only what the camera sees.
+- **Setting**: environment only, never the character. A place from their home that suits them, grounded in the world: late-medieval, early-Renaissance, stone and timber, tallow candlelight, hearth fires, mud roads. Verenthal's halls, markets and quays on the Telveth; the port of Corvest; village hearth-houses, taverns, markets and guild halls; Gravenholt's iron mountains and timber; Thornwold's cold wolds; Halvaren's fishing and salt coast; Ambrel's fens and granaries; Ellanmere's grain fields; the smouldering Vael Scar and the monster country around it.
 
 **Example (Wren)**
 - Appearance: `a 21 year old Irish foxkin woman, slight and quick, pale lightly freckled skin, fox-red hair worn loose to mid-back, fox-red fox ears tipped in black atop her head, a full plush red fox tail with a white tip, amber eyes`
 - Clothes: `a green and cream linen gown with embroidered sleeves, cut with a tail slit, a ribbon in her hair`
-- Setting: `a small manor solar, faded tapestries on stone walls, a window seat with cushions, soft afternoon light`
 - Expression & Position: `seated on a window seat with a lute in her lap, her tail curled around beside her, a sly quick smile at the viewer`
+- Setting: `a small manor solar, faded tapestries on stone walls, a window seat with cushions, soft afternoon light`
 
 ---
 
