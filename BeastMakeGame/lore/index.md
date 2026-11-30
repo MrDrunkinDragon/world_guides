@@ -38,6 +38,7 @@ Don't edit the world — editing can break the game's setup. Instead, select the
 - Isekai options — arrive from another world with no name in any ledger, or grow up here carrying a past life
 - A living realm — five dukedoms, the Scar and its Wardens, the Temple's Count, and houses that rise or are absorbed
 - Uses lorebooks to keep costs reasonable
+- Enhanced summarizer instructions, built for long play
 - Storymaster 3 Proactive by SelfB and TWNT — an author AI that plans scenes and drives NPCs who act on their own
 - Optional Xyphrax image director — high quality at low cost
 
