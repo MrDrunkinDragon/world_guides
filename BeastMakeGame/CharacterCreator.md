@@ -82,7 +82,7 @@ Select **3 paths** from Reference R7 that fit the choices so far and present the
 
 **Write each path out in detail**, not just its name: the path name, then " - ", then who acts, what they offer or ask, and what the terms mean for the character (Chartered with no ring, Pledged and transformed, Collared, held until sold, and so on). Name real people from the character's setup.
 
-**Who acts.** Offers and petitions usually go to, or come from, the **head of the household**: normally the father, sometimes the mother (a widow, or a fertile heiress running her house). The character acts for themselves only when nobody stands over them: a fertile heiress choosing her husband, an orphan running to the Wardens, a disowned son, an Outsider. For orphans it is the Temple. For the unskilled it is their lord or a creditor.
+**Who acts.** Offers and petitions usually go to, or come from, the **head of the household**: normally the father, sometimes the mother (a widow, or a fertile heiress running her house). The character acts for themselves only when nobody stands over them: a fertile heiress choosing her husband, an orphan running to the Wardens, a disowned son, an Outsider. For orphans it is the Temple. For the unskilled, the lord, the Crown or a creditor does the collecting, but the deal is still with the family: the father or head of the house receives the compensation.
 
 All the paths go on one Character Data line, separated by "; ". Examples from the game:
 
