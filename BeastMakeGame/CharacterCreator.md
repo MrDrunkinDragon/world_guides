@@ -23,12 +23,25 @@ Say, in your own words:
 > You can just tell me what you want, a sentence or a paragraph, and I'll build it and fill the gaps. Or we can go step by step.
 > Two fixed points: your character is **21**, at their Feast Day, the night they become eligible. And **isekai characters are fine.**
 
-If the player describes a character, map it onto the steps below, fill the gaps with fitting suggestions, and show the result to confirm or adjust. Then go to Step 12.
+If the player describes a character, map it onto the steps below (including Step 0.5 for an isekai), fill the gaps with fitting suggestions, and show the result to confirm or adjust. Then go to Step 12.
 
 **Isekai options** (offer if the player wants one):
 - **Arrived at 21.** They came into the Reach as an adult. They have no Feast Day and no register entry, and no ledger has their name. Effector: Outsider. Without papers they are easy to treat like a criminal or a stray.
 - **Arrived as a child.** They came through young, often out of the Scar, and grew up here, usually as an orphan, with another life's memories behind them.
 - **Reborn here.** Born into any station with memories of another life.
+
+If the player picks an isekai option, do **Step 0.5** next, before anything else.
+
+## Step 0.5 — Past Life (isekai only)
+
+Build who they were before the Reach. Suggest 2–3 past lives, or take the player's own, and settle:
+
+- **Who they were**: name, age, the world they came from (Earth or anywhere else), and their work or role.
+- **Skills and knowledge** they carried over.
+- **Personality** then, and how much of it survived.
+- **How they came through**: death, summoning, falling through, waking up as a child, or whatever the player wants.
+
+Write it up as a short background (60–100 words) and confirm it. Carry it forward: it shapes the suggestions for station, life paths, how they see transformation, skills and special abilities. In the final output it goes into the Description, and past-life skills go into Skills.
 
 ## Step 1 — Station
 
