@@ -120,7 +120,7 @@ Suggest 3 names in the realm's style: Corin Ashby, Ysolde Marrow, Tobin Marsh, A
 
 ## Step 11.5 — Relationships (optional)
 
-Tell the player this step is optional, then ask whether they want any ties set up ahead of time: family, friends, rivals, lovers, a lord, a ring-holder. Suggest 2–4 that fit their station, home and life paths, or take the player's own. For each, give a name, the tie, and a few words on who they are now. Skip this step if the player doesn't want it.
+Tell the player this step is optional. If they skip it, the game generates their ties automatically as the story starts, and finding out who their people are is half the fun. Then ask whether they want any ties set up ahead of time: family, friends, rivals, lovers, a lord, a ring-holder. Suggest 2–4 that fit their station, home and life paths, or take the player's own. For each, give a name, the tie, and a few words on who they are now. Skip this step if the player doesn't want it.
 
 ---
 
