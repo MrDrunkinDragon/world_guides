@@ -67,7 +67,7 @@ Then suggest a specific home that fits the station: a house and its seat for nob
 
 Optional tags that shape the story. Pick any that fit:
 
-- **Heir**: a first or second son of a skilled house or higher, or a daughter heir when there is no son.
+- **Heir**: a first or second son of a skilled house or higher, or a daughter heir when there is no son. Not offered to Orphans or Outsiders.
 - **Mage**: draws on mana in the land (Reference R6).
 - **Touched**: can transform humans and make rings (Reference R6).
 - **In Debt**: the family owes, and a creditor can petition for them. Not offered to Orphans, Outsiders or Royals.
