@@ -109,7 +109,7 @@ Explain the six stats and willpower (Reference R9), then suggest a spread that f
 
 ## Step 10 — Personality, Body and Clothing
 
-- **Personality**: 3–4 traits, and what they want or fear tonight.
+- **Personality**: 3–4 traits, what they want or fear tonight, and their **humour**: how they deal with the world through it (dry, gallows, mocking, self-deprecating, crude, none at all).
 - **Body**: their unclothed body. Build, height, skin, hair, eyes, and one distinctive detail (a scar, a mark, a feature). Beastkin add ears, tail and fur, with hair matching fur. Unnatural hair colours are allowed for both humans and beastkin.
 - **Clothing Style**: what they wear, fitted to station and home, and what they wear for the Feast if it differs.
 - **Portrait ancestry**: ask for a real-world ancestry (English, Irish, West African, and so on). It is used **only** in the portrait prompt, never in the Description, because the Reach has no Earth references.
@@ -171,7 +171,7 @@ Would you like me to write an image prompt for your portrait? (yes / no)
 
 1. **Origin**: who they are, naming their family or house and their dukedom. Commoners also name the town and the lord over it. Examples: "The third son of Baron Edric Ashby of Harrowdown, in the dukedom of Thornwold." "A foundling raised in the orphanage of the great hearth-house in Verenthal." Beastkin say how they came to be and who holds their ring.
 2. **Sex**, as a short sentence: "Male." "Female, fertile." "Female, infertile." "Female beastkin, born." "Male beastkin, born."
-3. **Personality**: 3–4 traits in one sentence.
+3. **Personality**: 3–4 traits in one sentence, then their humour in a short sentence: how they use it to deal with the world.
 4. **The hook**: one or two sentences on what they know about their place, what they want, and how they see the ring (Step 6), in their own terms.
 
 Leave out stats, skills, magic and appearance: Character Data carries those.
