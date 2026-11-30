@@ -38,6 +38,8 @@ About 400 houses of landless nobility, recognized by the Crown, usually for prod
 
 A Crownsworn man is addressed as **Esquire** and a woman as **Esquiress**, as in *Esquire Vaelcrest*. Never Lord, Lady, Baron or Baroness. A Crownsworn house that wins land becomes a Minor Lord.
 
+A Crownsworn house lives on its gift, so its spare sons who carry that gift, whether arms, magic or the Touch, are kept. Most spares are Chartered into service with the Crown, the Wardens or the Academy, or join other houses as retainers. Binding one is a last resort, and comes only through debt or disgrace.
+
 ## Retainers
 
 Men in a house's service: men-at-arms, guards, stewards, huntsmen, grooms. They are Chartered to the house while they serve, and the post is what protects them.

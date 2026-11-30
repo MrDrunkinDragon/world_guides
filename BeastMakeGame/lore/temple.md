@@ -33,6 +33,7 @@ The Temple is administered entirely by women, and run by women who have been mot
 - Most Sisters have already borne and raised children of their own.
 - A Sister is no one's wife, but she still bears. Her children come through the rites of the hearth-house, held as worship, and her births are sacred.
 - The Temple has its own mages, Touched and warrior women.
+- Temple dress marks rank and role. Novices, village Sisters and the senior Mothers each dress differently.
 
 ## The hearth-house
 

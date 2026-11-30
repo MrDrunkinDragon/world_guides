@@ -34,6 +34,7 @@ These are the realm's habits, not a ledger. Circumstance, debt and luck move peo
 - **Heirs**, the first and second sons of a skilled house or higher, are almost never bound.
 - **Orphans and the unskilled** are usually Collared.
 - **Younger sons, spares and infertile daughters** of houses are usually Pledged, bargained between houses.
+- **Crownsworn spare sons** who carry the house's gift are kept, and most are Chartered into service instead. Binding one takes debt or disgrace.
 - **Common-born mages and Touched** are Pledged on good terms.
 - **Active Wardens and serving retainers** are Chartered while they serve.
 - **Merchants and nobles** receive offers, not petitions. A petition against them only comes through debt.
