@@ -40,6 +40,8 @@ A few pairings are ruled out:
 - **Ferocity and Restraint** are never used together. You are either letting go or holding back.
 - **Magic** only ever supports when it is 4 or higher. A weak or absent gift never drags an action down.
 
+Stats follow *how* you act, never what the action is about. Arguing a point about magic is Cunning, not Magic.
+
 Because the approach picks the stats, how you describe your action matters. Play to your strengths.
 
 ## Willpower
