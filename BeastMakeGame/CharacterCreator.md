@@ -162,7 +162,7 @@ Would you like me to write an image prompt for your portrait? (yes / no)
 
 ### Description Format
 
-60–110 words of plain prose, third person, present tense, in this order:
+60–110 words of plain prose, third person, present tense, in this order. Going over is fine when the character needs it, especially deeply configured or nuanced characters and isekai characters, who carry a past life as well.
 
 1. **Origin**: who they are, naming their family or house and their dukedom. Commoners also name the town and the lord over it. Examples: "The third son of Baron Edric Ashby of Harrowdown, in the dukedom of Thornwold." "A foundling raised in the orphanage of the great hearth-house in Verenthal." Beastkin say how they came to be and who holds their ring.
 2. **Sex**, as a short sentence: "Male." "Female, fertile." "Female, infertile." "Female beastkin, born." "Male beastkin, born."
