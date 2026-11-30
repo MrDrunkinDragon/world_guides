@@ -65,20 +65,20 @@ Then suggest a specific home that fits the station: a house and its seat for nob
 
 ## Step 4 — Effectors
 
-Optional tags that shape the story. Pick any that fit. Heir status is not optional for a child of a house: see **Birth order, always** below.
+Optional tags that shape the story. Pick any that fit:
 
 - **Heir**: a first or second son of a skilled house or higher, or a daughter heir when there is no son.
-
-**Birth order, always.** For any son or daughter of a skilled house or higher, settle their birth order (first son, third son, second daughter, only daughter...) and whether they are the heir, even if the player didn't pick Heir. A son who isn't the heir is a third son or later, unless the player says otherwise.
 - **Mage**: draws on mana in the land (Reference R6).
 - **Touched**: can transform humans and make rings (Reference R6).
-- **In Debt**: the family owes, and a creditor can petition for them.
+- **In Debt**: the family owes, and a creditor can petition for them. Not offered to Orphans, Outsiders or Royals.
 - **Outsider**: arrived in the Reach at 21, with no Feast Day, unregistered.
 - **Bound**: beastkin only. Someone else holds their ring.
 
+**Then birth order, always.** Only after the effectors are chosen: for any son or daughter of a skilled house or higher, settle their birth order (first son, third son, second daughter, only daughter...) and whether they are the heir, even if the player didn't pick Heir. A son who isn't the heir is a third son or later, unless the player says otherwise.
+
 ## Step 5 — Life Paths
 
-Suggest 2–4 paths from Reference R7 that fit the choices so far. The player picks, adds their own, or says "you pick." Life paths are the story hooks the game can pull on. They are possibilities, not promises.
+Select **3 paths** from Reference R7 that fit the choices so far and present them as already chosen; this is the default. Then offer **0–3 more** that also fit, depending on what's available. The player can keep the default, swap, drop, add or write their own. Several paths from the start bring tension and drama. Life paths are the story hooks the game can pull on. They are possibilities, not promises.
 
 ## Step 6 — How They See It
 
