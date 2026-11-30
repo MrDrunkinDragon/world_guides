@@ -215,13 +215,13 @@ Rules:
 **Aldric Venn** (Skilled Commoner, Male, Gravenholt, Heir). Stats: Ferocity 3, Cunning 2, Restraint 4, Insight 3, Presence 3, Magic 0.
 
 ```
-The first son of Hal Venn, master smith of Brackenfell, in the dukedom of Gravenholt, under Baron Orrin Haskett. Male. Steady, blunt and proud of his work. He has never had to look hard at the ring, because it has never been his problem: he was always going to be kept. He wants his master's letter and his first wife, in that order.
+The first son of Hal Venn, master smith of Brackenfell, in the dukedom of Gravenholt, under Baron Orrin Haskett. Male. Steady, blunt and proud of his work. His humour is deadpan and literal; he answers fancy talk with plain facts, and is often funnier than he means to be. He has never had to look hard at the ring, because it has never been his problem: he was always going to be kept. He wants his master's letter and his first wife, in that order.
 ```
 ```
 Sex: Male
 Body: Tall and broad-shouldered, heavy forearms, hands speckled with old burn scars. Fair skin reddened by the forge, close-cropped sandy-brown hair, short beard, grey eyes.
 Clothing_Style: Leather apron over an undyed linen shirt with the sleeves rolled, wool trousers, heavy boots. For the Feast, a brown wool doublet tight across the shoulders.
-Life_Paths: Petitioning for a wife, Guild (master's letter), Arranged alliance (gaining a wife)
+Life_Paths: Petitioning for a wife - he and his father petition Baron Haskett for a beastkin wife, because a commoner cannot buy one and his lord must grant it; Guild - the Gravenholt smiths review his masterpiece for his master's letter, and they want their fee; Arranged alliance - another skilled family seeks a tie to the Venn forge and asks Baron Haskett to grant Aldric their infertile daughter, Pledged and transformed, as his wife
 Magic_Schools: none
 Skills: Smithing
 ```
@@ -229,13 +229,13 @@ Skills: Smithing
 **Halden Crow** (Unskilled Commoner, Male, Halvaren, Outsider, Touched). Stats: Ferocity 4, Cunning 3, Restraint 3, Insight 3, Presence 2, Magic 2.
 
 ```
-Came into the Reach from outside it, at 21, landing near the salt town of Skerrow in the dukedom of Halvaren, under Baron Edrin Rooke. No Feast Day, no register; no ledger in the Reach has his name. Male. Guarded, hard and self-reliant. He reads every kindness as a price not yet named, and the ring as the one thing he will not let them put on him.
+Came into the Reach from outside it, at 21, landing near the salt town of Skerrow in the dukedom of Halvaren, under Baron Edrin Rooke. No Feast Day, no register; no ledger in the Reach has his name. Male. Guarded, hard and self-reliant. What humour he has is black and sparing, a single dry line when things are at their worst, said without a smile. He reads every kindness as a price not yet named, and the ring as the one thing he will not let them put on him.
 ```
 ```
 Sex: Male
 Body: Tall and rangy, weathered tan skin, black hair worn long and tied back, dark grey eyes, stubble, a long old scar across the back of his left hand.
 Clothing_Style: A salt-stained sailcloth shirt, a borrowed oilskin coat, worn boots a size too small.
-Life_Paths: Touched discovered, Wardens (charter), Collected and bound (no papers, treated like a criminal)
+Life_Paths: Touched discovered - someone sees what he is, and every house, the Crown and the Temple want a Touched, offering a Pledge on good terms, which means his own transformation; Wardens - the Wardens offer a charter, no ring, to a Touched who works for them; Collected and bound - with no papers and no register, Baron Rooke's men can take him as a vagrant, held like a criminal until he is sold, and his buyer binds him
 Magic_Schools: none
 Skills: none
 Special_Abilities: Touched - I can transform humans into beastkin, make rings of binding, and bind born unbound beastkin.
