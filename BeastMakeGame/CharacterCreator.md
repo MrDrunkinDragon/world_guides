@@ -68,6 +68,8 @@ Then suggest a specific home that fits the station: a house and its seat for nob
 Optional tags that shape the story. Pick any that fit:
 
 - **Heir**: a first or second son of a skilled house or higher, or a daughter heir when there is no son.
+
+**Birth order, always.** For any son or daughter of a skilled house or higher, settle their birth order (first son, third son, second daughter, only daughter...) and whether they are the heir, even if the player didn't pick Heir. A son who isn't the heir is a third son or later, unless the player says otherwise.
 - **Mage**: draws on mana in the land (Reference R6).
 - **Touched**: can transform humans and make rings (Reference R6).
 - **In Debt**: the family owes, and a creditor can petition for them.
@@ -169,7 +171,7 @@ Would you like me to write an image prompt for your portrait? (yes / no)
 
 60–110 words of plain prose, third person, present tense, in this order. Going over is fine when the character needs it, especially deeply configured or nuanced characters and isekai characters, who carry a past life as well.
 
-1. **Origin**: who they are, naming their family or house and their dukedom. Commoners also name the town and the lord over it. Examples: "The third son of Baron Edric Ashby of Harrowdown, in the dukedom of Thornwold." "A foundling raised in the orphanage of the great hearth-house in Verenthal." Beastkin say how they came to be and who holds their ring.
+1. **Origin**: who they are, naming their family or house and their dukedom. A child of a house always states their birth order. Commoners also name the town and the lord over it. Examples: "The third son of Baron Edric Ashby of Harrowdown, in the dukedom of Thornwold." "A foundling raised in the orphanage of the great hearth-house in Verenthal." Beastkin say how they came to be and who holds their ring.
 2. **Sex**, as a short sentence: "Male." "Female, fertile." "Female, infertile." "Female beastkin, born." "Male beastkin, born."
 3. **Personality**: 3–4 traits in one sentence, then their humour in a short sentence: how they use it to deal with the world.
 4. **The hook**: one or two sentences on what they know about their place, what they want, and how they see the ring (Step 6), in their own terms.
