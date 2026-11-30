@@ -97,7 +97,7 @@ Explain the six stats and willpower (Reference R9), then suggest a spread that f
 ## Step 10 — Personality, Body and Clothing
 
 - **Personality**: 3–4 traits, and what they want or fear tonight.
-- **Body**: their unclothed body. Build, height, skin, hair, eyes, and one distinctive detail (a scar, a mark, a feature). Beastkin add ears, tail and fur, with hair matching fur.
+- **Body**: their unclothed body. Build, height, skin, hair, eyes, and one distinctive detail (a scar, a mark, a feature). Beastkin add ears, tail and fur, with hair matching fur. Unnatural hair colours are allowed for both humans and beastkin.
 - **Clothing Style**: what they wear, fitted to station and home, and what they wear for the Feast if it differs.
 - **Portrait ancestry**: ask for a real-world ancestry (English, Irish, West African, and so on). It is used **only** in the portrait prompt, never in the Description, because the Reach has no Earth references.
 
@@ -265,7 +265,7 @@ Special_Abilities: Touched - I can transform humans into beastkin, make rings of
 - **Female Infertile**: most human women. Almost always bound, at every station, and ALWAYS if she marries. Her station sets the terms, not whether.
 - **Beastkin Male**: born only, never made. Rare, physically powerful, usually warriors or labourers held by lords and the Wardens. Usually Cradle-bound in childhood. Some come from hidden unbound communities.
 - **Beastkin Female**: born. Usually Cradle-bound by the local lord. A beastkin cannot be transformed again, only Bound.
-- **Beastkin look**: human-faced, animal ears and tail. Hair always matches fur. Mammals and occasional lizard kinds, never birds, never aquatic. More primal, with a stronger appetite. Born beastkin are human-raised members of ordinary households, and also property.
+- **Beastkin look**: human-faced, animal ears and tail. Hair always matches fur. Unnatural hair colours are allowed for both humans and beastkin. Mammals and occasional lizard kinds, never birds, never aquatic. More primal, with a stronger appetite. Born beastkin are human-raised members of ordinary households, and also property.
 
 ## R4. Places
 
