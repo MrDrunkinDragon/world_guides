@@ -1,0 +1,49 @@
+---
+title: The Crown and the Nobility
+parent: Society
+nav_order: 1
+---
+
+# The Crown and the Nobility
+
+## The Crown
+
+The **King** rules the Vael Reach from Verenthal. His **Queen** is human and fertile, the highest thing anyone can display, and the model every house imitates.
+
+The King's beastkin are given, not bought: sons and daughters of houses seeking favour, and the King holds every one of their rings. Each of them is a house with something at court and a claim it wants honoured. Who is in that household, and who holds which ring, is the oldest game in the realm.
+
+The King keeps no more than five wives, like any man. The Crown holds its own stock and keeps the largest retinue in the realm.
+
+## The noble ranks
+
+Each rank holds its land under the one above. These are the only noble ranks there are.
+
+| Rank | Houses | Holds |
+|---|---|---|
+| **Duke** | 5 | A dukedom of three to five earldoms |
+| **Earl** | ~20 | About four baronies, around 22,000 people |
+| **Baron** | ~80 | About four minor lordships, around 5,500 people |
+| **Minor Lord** | ~300 | A holding of around 1,400 people, the bottom of the landed |
+| **Crownsworn** | ~400 | No land |
+
+Noble life is bloodline, land and political power. It is patriarchal, and its internal politics are vicious. Children are assets to be deployed. Large holdings keep a household Touched.
+
+A lord who misses his Count and drops land or title will find his neighbours petitioning for whatever he drops. The marches nearer the Scar run short more often than the heartland.
+
+Noble mages are trusted, because the house stands behind them. Noble-born men who are mages or Touched are Chartered. A Touched of noble birth is an asset the house guards closely.
+
+## Crownsworn
+
+About 400 houses of landless nobility, recognized by the Crown, usually for producing warriors, mages, Touched, or other skills the Crown wants to protect or foster. They are titled, but in standing they sit below the Greater Merchants and above ordinary merchants. With no land, they owe no Count.
+
+A Crownsworn man is addressed as **Esquire** and a woman as **Esquiress**, as in *Esquire Vaelcrest*. Never Lord, Lady, Baron or Baroness. A Crownsworn house that wins land becomes a Minor Lord.
+
+## Retainers
+
+Men in a house's service: men-at-arms, guards, stewards, huntsmen, grooms. They are Chartered to the house while they serve, and the post is what protects them.
+
+Fathering children on the lord's stock is part of the service, up to five women each, counting any wife of their own. Those children belong to the lord.
+
+Retainers come from kept unskilled men, orphans spared conversion, and spare sons. A third son who trains as a warrior or mage often becomes one. When a retainer is dismissed, crippled or ages out, the protection ends and his station decides what happens next.
+
+Fighting men die young. Retainers, Wardens and born beastkin men often do not live out a full life.

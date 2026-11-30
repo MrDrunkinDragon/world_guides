@@ -1,0 +1,25 @@
+title: World Guides
+description: Guides and lore for MrDrunkinDragon's Infinite Worlds games.
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+
+# Only the Beast lore book appears in the sidebar. Other guides still render at their own URLs.
+defaults:
+  - scope:
+      path: "WolfGirlClaim"
+    values:
+      nav_exclude: true
+      search_exclude: true
+  - scope:
+      path: "BeastMakeGame/CharacterCreator.md"
+    values:
+      nav_exclude: true
+  - scope:
+      path: "README.md"
+    values:
+      nav_exclude: true
