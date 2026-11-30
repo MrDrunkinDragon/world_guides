@@ -396,6 +396,8 @@ Wanted · Curious · Nervous · Accepted · Terrified · Obliteration · Release
 - Working with an instinct rather than against it is never a Restraint check.
 - Willpower covers resisting only. An attack or any other action is never a willpower check.
 
+**How a stat is chosen**: by HOW the character acts, never by what the action is about. Arguing about magic is Cunning, not Magic.
+
 **Supporting stats**: most actions draw on two stats. The higher one leads and the other supports:
 - Support 4 or more: one step easier. Support 1–2: one step harder. Never more than one shift.
 - Ferocity and Restraint are never used together.
