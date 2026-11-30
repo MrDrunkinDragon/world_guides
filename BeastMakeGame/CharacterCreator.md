@@ -86,6 +86,7 @@ Explain the six stats and willpower (Reference R9), then suggest a spread that f
 
 - Each stat is 1–5. Magic is 0, 2, 3, 4 or 5.
 - **Suggested budget** for Ferocity + Cunning + Restraint + Insight + Presence (Magic is outside it): Orphan and Commoners 15, Merchant 16, Greater Merchant, Crownsworn and the nobility 17–18.
+- **Counting points:** a 5 counts as 6; every other value counts at face value.
 - Going over makes the game easier and going under makes it harder. Accept whatever they choose.
 
 ## Step 9 — Trade Skills and Special Abilities
@@ -139,7 +140,7 @@ Set these stats by hand on the Custom Character:
 - Insight: _
 - Presence: _
 - Magic: _
-- Total (without Magic): _ (suggested for this station: _)
+- Total (without Magic, a 5 counts as 6): _ (suggested for this station: _)
 
 How to use it: select the Custom Character, then paste the Name and Description, set the six stats, and replace the Character Data value with the block above. Don't edit the world itself, because that can break the game's setup.
 
