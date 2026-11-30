@@ -80,6 +80,21 @@ Optional tags that shape the story. Pick any that fit:
 
 Select **3 paths** from Reference R7 that fit the choices so far and present them as already chosen; this is the default. Then offer **0–3 more** that also fit, depending on what's available. The player can keep the default, swap, drop, add or write their own. Several paths from the start bring tension and drama. Life paths are the story hooks the game can pull on. They are possibilities, not promises.
 
+**Write each path out in detail**, not just its name: the path name, then " - ", then who acts, what they offer or ask, and what the terms mean for the character (Chartered with no ring, Pledged and transformed, Collared, held until sold, and so on). Name real people from the character's setup.
+
+**Who acts.** Offers and petitions usually go to, or come from, the **head of the household**: normally the father, sometimes the mother (a widow, or a fertile heiress running her house). The character acts for themselves only when nobody stands over them: a fertile heiress choosing her husband, an orphan running to the Wardens, a disowned son, an Outsider. For orphans it is the Temple. For the unskilled it is their lord or a creditor.
+
+All the paths go on one Character Data line, separated by "; ". Examples from the game:
+
+- **Corin Ashby** (a baron's third son, a mage):
+  `Life_Paths: Retainer - his father or a greater Thornwold house offers him sworn service as a retainer, Chartered with no ring, breeding the lord's stock; Academy - his fire is noticed, and if he is the house's only mage it keeps him Chartered and may raise him toward heir, otherwise it sponsors his training to sell him well; Arranged alliance - a stronger house offers gold or a betrothal for him, which means he is Pledged and transformed to marry into it; Martial prowess - a Warden captain or a march lord offers a charter for his sword and horse, no ring while he serves`
+- **Mira Callow** (a Greater Merchant's infertile daughter):
+  `Life_Paths: Offered, not petitioned - houses send offers to Osric Callow for her, gold and alliances for the Callow house, never petitions; Infertile woman's marriage - any marriage means she is Pledged and transformed, so the Terms of Binding are the real bargain; Pledged on terms - she can negotiate who holds her ring, whether she can be resold, her trade rights and what her children are owed; Academy - her arcane and water magic interest the Academy, and a sponsor would want her Pledged on good terms`
+- **Tamsin Reed** (an unskilled son in debt):
+  `Life_Paths: Family debt - the grain factor petitions to collect him against his father's debt, and he is held until he is sold, redeemed, or bound by his buyer; Taken for the Count - Lord Dray is short on his Count to Baron Vane, and an unskilled son is the cheapest way to meet it, Collared; Wardens - if he runs, the Wardens take him, and while he fights he holds a charter, no ring, and no petition can reach him; Collared at 21 - unskilled and in debt, he can be sold for silver with no terms`
+- **Sera** (an orphan mage):
+  `Life_Paths: Collared at 21 - the Temple sells her for silver to whoever paid its fee, with no terms; Academy - an Academy master or a noble sponsor has heard of her illusions and claims her, Pledged on good terms and transformed; Temple - the Sisters who raised her offer to keep her as one of them, transformed, the Temple holding her ring; Wardens - if she runs, the Wardens take orphans who can be useful, Pledged, and her shadows are useful`
+
 ## Step 6 — How They See It
 
 For humans: **how they see transformation.** For beastkin: **how they see ownership.** Suggest 2–3 from Reference R8 that fit, or accept the player's own. This is woven into the Description. It is not a separate field.
@@ -146,7 +161,7 @@ Character Data:
 Sex: [Male or Female]
 Body: [body]
 Clothing_Style: [clothing style]
-Life_Paths: [paths, comma-separated]
+Life_Paths: [detailed paths, separated by "; "]
 Magic_Schools: [schools, or none]
 Skills: [skills, or none]
 Special_Abilities: [only if they have any; otherwise leave this line out]
