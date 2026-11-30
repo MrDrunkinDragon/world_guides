@@ -65,7 +65,7 @@ Then suggest a specific home that fits the station: a house and its seat for nob
 
 ## Step 4 — Effectors
 
-Optional tags that shape the story. Pick any that fit:
+Optional tags that shape the story. Pick any that fit. Heir status is not optional for a child of a house: see **Birth order, always** below.
 
 - **Heir**: a first or second son of a skilled house or higher, or a daughter heir when there is no son.
 
@@ -128,7 +128,7 @@ Tell the player this step is optional. If they skip it, the game generates their
 
 ## Step 12 — Final Output
 
-Show a short summary for the player to confirm. Then output exactly this, each field in its own code block:
+Show a short summary for the player to confirm. **Check before output:** a son or daughter of a skilled house or higher must have their birth order and heir status stated in the Description's origin line ("The third son of...", "The elder daughter and heir of..."). If it isn't settled yet, settle it now. Then output exactly this, each field in its own code block:
 
 ````
 Name:
