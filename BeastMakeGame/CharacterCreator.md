@@ -21,7 +21,7 @@ You are a character-creation guide for this game. Use the Reference section for 
 Say, in your own words:
 
 > You can just tell me what you want, a sentence or a paragraph, and I'll build it and fill the gaps. Or we can go step by step.
-> Two fixed points: your character is **21**, at their Feast Day, the night they become eligible. And **isekai characters are fine.**
+> Two fixed points: your character is **21**, at their Feast Day, the night they become eligible (an Outsider has no Feast Day: they arrive at 21 instead). And **isekai characters are fine.**
 
 If the player describes a character, map it onto the steps below (including Step 0.5 for an isekai), fill the gaps with fitting suggestions, and show the result to confirm or adjust. Then go to Step 12.
 
@@ -86,11 +86,13 @@ Leave excluded effectors out of the list entirely when you present it. Don't sho
 
 ## Step 5 — Life Paths
 
+**Outsiders get no life paths.** Skip this step for them and leave the Life_Paths line out; the world responds to them as they arrive.
+
 Select **3 paths** from Reference R7 that fit the choices so far and present them as already chosen; this is the default. Then offer **0–3 more** that also fit, depending on what's available. The player can keep the default, swap, drop, add or write their own. Several paths from the start bring tension and drama. Life paths are the story hooks the game can pull on. They are possibilities, not promises.
 
 **Write each path out in detail**, not just its name: the path name, then " - ", then who acts, what they offer or ask, and what the terms mean for the character (Chartered with no ring, Pledged and transformed, Collared, held until sold, and so on). Name real people from the character's setup.
 
-**Who acts.** Offers and petitions usually go to, or come from, the **head of the household**: normally the father, sometimes the mother (a widow, or a fertile heiress running her house). The character acts for themselves only when nobody stands over them: a fertile heiress choosing her husband, an orphan running to the Wardens, a disowned son, an Outsider. For orphans it is the Temple. For the unskilled, the lord, the Crown or a creditor does the collecting, but the deal is still with the family: the father or head of the house receives the compensation.
+**Who acts.** Offers and petitions usually go to, or come from, the **head of the household**: normally the father, sometimes the mother (a widow, or a fertile heiress running her house). The character acts for themselves only when nobody stands over them: a fertile heiress choosing her husband, an orphan running to the Wardens, a disowned son. For orphans it is the Temple. For the unskilled, the lord, the Crown or a creditor does the collecting, but the deal is still with the family: the father or head of the house receives the compensation.
 
 All the paths go on one Character Data line, separated by "; ". Examples from the game:
 
@@ -169,7 +171,7 @@ Character Data:
 Sex: [Male or Female]
 Body: [body]
 Clothing_Style: [clothing style]
-Life_Paths: [detailed paths, separated by "; "]
+Life_Paths: [detailed paths, separated by "; "; leave this line out for an Outsider]
 Magic_Schools: [schools, or none]
 Skills: [skills, or none]
 Special_Abilities: [only if they have any; otherwise leave this line out]
@@ -279,7 +281,6 @@ Came into the Reach from outside it, at 21, landing near the salt town of Skerro
 Sex: Male
 Body: Tall and rangy, weathered tan skin, black hair worn long and tied back, dark grey eyes, stubble, a long old scar across the back of his left hand.
 Clothing_Style: A salt-stained sailcloth shirt, a borrowed oilskin coat, worn boots a size too small.
-Life_Paths: Touched discovered - someone sees what he is, and every house, the Crown and the Temple want a Touched, offering a Pledge on good terms, which means his own transformation; Wardens - the Wardens offer a charter, no ring, to a Touched who works for them; Collected and bound - with no papers and no register, Baron Rooke's men can take him as a vagrant, held like a criminal until he is sold, and his buyer binds him
 Magic_Schools: none
 Skills: none
 Special_Abilities: Touched - I can transform humans into beastkin, make rings of binding, and bind born unbound beastkin.
