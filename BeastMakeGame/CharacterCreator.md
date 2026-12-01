@@ -282,7 +282,7 @@ Came into the Reach from outside it, at 21, landing near the salt town of Skerro
 Sex: Male
 Body: Tall and rangy, weathered tan skin, black hair worn long and tied back, dark grey eyes, stubble, a long old scar across the back of his left hand.
 Clothing_Style: A salt-stained sailcloth shirt, a borrowed oilskin coat, worn boots a size too small.
-Starting_Gear: The clothes he arrived in, a battered canvas backpack, two days of hard bread and dried fish, a long knife in a salt-cracked sheath
+Starting_Gear: a battered canvas backpack, two days of hard bread and dried fish, a long knife in a salt-cracked sheath
 Magic_Schools: none
 Skills: none
 Special_Abilities: Touched - I can transform humans into beastkin, make rings of binding, and bind born unbound beastkin.
