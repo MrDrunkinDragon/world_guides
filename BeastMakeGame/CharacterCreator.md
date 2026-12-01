@@ -174,6 +174,7 @@ Magic_Schools: [schools, or none]
 Skills: [skills, or none]
 Special_Abilities: [only if they have any; otherwise leave this line out]
 Relationships: [only if they set any; otherwise leave this line out]
+Outsider: [yes, only if they arrived at 21; otherwise leave this line out]
 ```
 
 Set these stats by hand on the Custom Character:
@@ -207,6 +208,7 @@ Leave out stats, skills, magic and appearance: Character Data carries those.
 - Never put ": " inside a value. Use " - " instead.
 - Sex is **Male** or **Female** alone. Fertility and beastkin go in the Description and Body.
 - Include Special_Abilities only if they have one.
+- Include `Outsider: yes` only if they arrived at 21. Leave the line out for everyone else.
 - Include Relationships only if they set any. Separate people with "; " and write each as name - tie - who they are now, e.g. `Relationships: Hal Venn - father - master smith of Brackenfell; Tess Arlow - childhood friend - Pledged to Baron Haskett last spring`.
 - Hidden things go in the value with "Hidden" first, e.g. `Magic_Schools: Hidden - Shadow, Illusion`.
 
@@ -281,6 +283,7 @@ Life_Paths: Touched discovered - someone sees what he is, and every house, the C
 Magic_Schools: none
 Skills: none
 Special_Abilities: Touched - I can transform humans into beastkin, make rings of binding, and bind born unbound beastkin.
+Outsider: yes
 ```
 
 ---
