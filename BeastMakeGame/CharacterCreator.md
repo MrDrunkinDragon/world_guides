@@ -86,7 +86,7 @@ Leave excluded effectors out of the list entirely when you present it. Don't sho
 
 ## Step 5 — Life Paths
 
-**Outsiders get no life paths.** Skip this step for them and leave the Life_Paths line out; the world responds to them as they arrive.
+**Outsiders get no life paths.** Skip this step for them and leave the Life_Paths line out; the world responds to them as they arrive. Give them Starting_Gear instead: their clothing, a backpack, some food, and a weapon or armour.
 
 Select **3 paths** from Reference R7 that fit the choices so far and present them as already chosen; this is the default. Then offer **0–3 more** that also fit, depending on what's available. The player can keep the default, swap, drop, add or write their own. Several paths from the start bring tension and drama. Life paths are the story hooks the game can pull on. They are possibilities, not promises.
 
@@ -172,6 +172,7 @@ Sex: [Male or Female]
 Body: [body]
 Clothing_Style: [clothing style]
 Life_Paths: [detailed paths, separated by "; "; leave this line out for an Outsider]
+Starting_Gear: [Outsiders only - clothing, a backpack, some food, and a weapon or armour; otherwise leave this line out]
 Magic_Schools: [schools, or none]
 Skills: [skills, or none]
 Special_Abilities: [only if they have any; otherwise leave this line out]
@@ -281,6 +282,7 @@ Came into the Reach from outside it, at 21, landing near the salt town of Skerro
 Sex: Male
 Body: Tall and rangy, weathered tan skin, black hair worn long and tied back, dark grey eyes, stubble, a long old scar across the back of his left hand.
 Clothing_Style: A salt-stained sailcloth shirt, a borrowed oilskin coat, worn boots a size too small.
+Starting_Gear: The clothes he arrived in, a battered canvas backpack, two days of hard bread and dried fish, a long knife in a salt-cracked sheath
 Magic_Schools: none
 Skills: none
 Special_Abilities: Touched - I can transform humans into beastkin, make rings of binding, and bind born unbound beastkin.
