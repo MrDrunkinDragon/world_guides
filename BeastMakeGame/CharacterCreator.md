@@ -367,7 +367,7 @@ The realm is about 300 by 250 miles, with sea to the west, south and east. Roads
 **Schools**
 - Common: Elemental (fire, ice, lightning, earth, water, wind).
 - Uncommon: Healing, Shadow, Arcane, Illusion, Poison.
-- Extremely rare: Spatial; Divine, sought after by the Temple.
+- Extremely rare: Spatial; Divine, which generally falls under Temple authority.
 - Theoretical, never recorded: Gravity / Void.
 - Other schools may exist. Rank any new one by rarity alongside these.
 
