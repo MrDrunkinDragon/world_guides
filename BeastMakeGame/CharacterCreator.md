@@ -306,7 +306,7 @@ Outsider: yes
 - **The Count**: the Temple tallies every birth. Each landed lord owes a quota of live births. Miss it and he loses revenue, then land, then title, and a lord short on his Count takes the unskilled of his holding.
 - **The Temple of the Hearth**: the only faith. A real, old goddess of the hearth. Bearing is grace, yielding is virtue, refusal is pride. Run entirely by women who have been mothers. Every Sister is beastkin. It keeps the birth register, runs the orphanages and sells orphans at 21.
 - **The Wardens**: a chartered guild that fights the Scar's monsters, clears roads and escorts trade. It hires anyone who can fight, of any birth. An active Warden is Chartered. Companies run on beastkin muscle.
-- **The Academy** (Verenthal): trains mages. It is where houses shop for them.
+- **The Academy** (Verenthal): trains mages. It is where the nobility trains its own and buys the rare common-born.
 - **Tone**: an amoral, open world. The world does not protect the player, and transformation is a real threat to anyone it could reach.
 
 ## R2. Stations
@@ -314,8 +314,8 @@ Outsider: yes
 | Station | What it means | Ring | Suggested stats |
 |---|---|---|---|
 | Royal | The King's family, in Verenthal. The Queen is human and fertile, the model every house imitates. | Noble rules at the very top. | 17–18 |
-| Duke / Earl / Baron / Minor Lord | Landed nobility: 5 dukes, ~20 earls, ~80 barons, ~300 minor lords. They owe the Count. Children are assets. Large holdings keep a household Touched. | Heirs kept. Spares and infertile daughters are Pledged in alliances. Noble men who are mages or Touched are Chartered; noble women likely Pledged. Offers, not petitions, except through debt. | 17–18 |
-| Crownsworn | ~400 landless noble houses, recognized for warriors, mages, Touched or skills the Crown fosters. Titled, below Greater Merchants. No Count. | Heirs kept. Spare sons who carry the house's gift (its arms, magic or the Touch) are kept too. Most spares are Chartered into service with the Crown, the Wardens or the Academy, or join other houses as retainers. Binding one is a last resort, through debt or disgrace. | 17–18 |
+| Duke / Earl / Baron / Minor Lord | Landed nobility: 5 dukes, ~20 earls, ~80 barons, ~300 minor lords. They owe the Count. Children are assets. Most barons and above keep a Touched. | Heirs kept. Spares and infertile daughters are Pledged in alliances. Noble men who are mages or Touched are Chartered; noble women likely Pledged. Offers, not petitions, except through debt. | 17–18 |
+| Crownsworn | ~400 landless noble houses, raised for a gift the Crown keeps out of the great houses' hands: warriors, a rare common-born mage line, or another skill it fosters. Titled, below Greater Merchants. No Count. | Heirs kept. Spare sons who carry the house's gift (its arms or magic) are kept too. Most spares are Chartered into service with the Crown, the Wardens or the Academy, or join other houses as retainers. Binding one is a last resort, through debt or disgrace. | 17–18 |
 | Greater Merchant | About 6 houses dealing in gold. Not noble. Buy and marry toward nobility. | Offers, not petitions. Spares Pledged house to house, never on the open market. | 17–18 |
 | Merchant | ~400 trading and guild houses. Silver. Can usually afford their own wives. | Offers, not petitions. Spares Pledged house to house. | 16 |
 | Skilled Commoner | Farmers, smiths, weavers, scribes, sellswords, midwives. Crafts are hoarded inside the family. Guilds hold what power commoners have. | Heirs kept. Younger sons married off or sold. A valuable skill means Chartered. Commoners petition their lord for a wife. | 15 |
@@ -323,7 +323,7 @@ Outsider: yes
 | Orphan | No family and no legal standing. Raised by the Temple and sold at 21 for silver. | Usually Collared. Skill, magic or martial prowess means Pledged. Magical promise means the Academy. | 15 |
 | Disowned noble | Counts as a skilled commoner with a stigma. | Any terms they get bind them. The Wardens are the usual way out. | 15 |
 
-**Retainers** are men in a house's service: men-at-arms, guards, stewards, huntsmen. They are Chartered while they serve and breed the lord's stock. A third son who trains as a warrior or mage often ends up one.
+**Retainers** are men in a house's service: men-at-arms, guards, stewards, huntsmen. They are Chartered while they serve and breed the lord's stock. A third son who trains as a warrior often ends up one. A mage son serves his own house.
 
 ## R3. Sex
 
@@ -360,7 +360,7 @@ The realm is about 300 by 250 miles, with sea to the west, south and east. Roads
 
 ## R6. Magic and the Touched
 
-- Magic is rare. **Mages** draw on mana in the land. **The Touched** come from the Scar or its residue. They can transform humans and make rings, and usually that is their only power. A mage is rarely also Touched.
+- Magic is rare. **Mages** draw on mana in the land. Magic runs mostly in noble lines; nobles hoard it, and a common-born mage is rare. **The Touched** come from the Scar or its residue, mostly common-born in the Fringe towns. They can transform humans and make rings, and usually that is their only power. A mage is rarely also Touched.
 - Both are prized as breeders, because a Bound mage's human children may inherit magic.
 - Power without a house is drawn into one: a noble house, the Temple, the Wardens or the Academy. A Touched born outside the nobility is courted, Pledged or taken, and rarely stays free a year.
 
