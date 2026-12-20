@@ -30,5 +30,6 @@ In law, a beastkin is property, and that ownership is protected like any other.
 - About a quarter of the people are under 21, and most children are human.
 - Almost everyone was raised by a beastkin mother, and every household has beastkin in it: mothers, sisters, aunts, wives.
 - Common life happens at the temple, the tavern, the market and the guild hall.
+- Guards and soldiers are human men, beastkin women Bound for combat, and rarely male beastkin.
 
 The realm holds about 500,000 people, as many as a dying land can feed. The ratio of women to men runs a little lower in the heartland and a little higher in the marches.

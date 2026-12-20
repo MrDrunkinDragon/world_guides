@@ -24,6 +24,8 @@ Other schools may exist.
 
 The Touched come from the Scar or its residue. The Touch usually appears in common-born children of the Fringe towns around the Scar, and rarely passes down. They can transform people into beastkin and make the rings of binding, and usually that is their only power. Being Touched is not being a mage: the Touched have no school. Someone who is both is extremely rare.
 
+The Touched look like anyone else. A transformation drains them like a spell, and rest restores them.
+
 A transformation costs gold, unless a house keeps its own Touched. Most barons and above do, as a wife or Pledged to the house, and some minor lords. Merchant houses rarely have one. Every Wardens hold keeps a Pledged Touched.
 
 ## Why magic is prized

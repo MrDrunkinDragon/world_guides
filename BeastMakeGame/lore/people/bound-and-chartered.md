@@ -11,8 +11,8 @@ Everyone in the Reach knows these words.
 | Term | Means |
 |---|---|
 | **Bound** | A beastkin whose ring someone else holds and wears. Bound always means beastkin. |
-| **Collared** | Bound with no terms. Sold by the head, as a wife or as a lord's stock. |
-| **Pledged** | Bound under written **Terms of Binding**, often a marriage. A golden cage, and a real step up. |
+| **Collared** | Bound with no terms. Sold by the head, as a wife, as a lord's breeding stock, or Collared into service. They literally wear a collar. |
+| **Pledged** | Bound under written **Terms of Binding**, because they were worth more than a womb. The terms say what they do: a marriage, a post, a craft, arms or the Temple. They wear a necklace. A golden cage, and a real step up. |
 | **Cradle-bound** | A born beastkin, bound in childhood. Never transformed. |
 | **Chartered** | Not Bound at all: no ring, not transformed. Held by a charter instead, and trusted because there is a family or house behind them. |
 
@@ -40,6 +40,6 @@ These are the realm's habits, not a ledger. Circumstance, debt and luck move peo
 - **Merchants and nobles** receive offers, not petitions. A petition against them only comes through debt.
 - **Criminals** who cannot pay their fines are held until someone pays the debt or buys them, and the buyer does the binding. A sentence overrides station.
 
-Eligible is not the same as taken. Transformation costs gold, so a lord converts what his Count needs, and many unskilled men are kept as labour.
+Eligible is not the same as taken. No one is transformed to work: transformation costs gold, and work earns copper. Gold buys a womb, a skill kept, or a bond. A lord converts what his Count needs, and many unskilled men are kept as labour.
 
 Every human man over 21 was *kept*: someone decided he was worth more as a man. He knows it, and so does everyone else.

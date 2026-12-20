@@ -18,8 +18,8 @@ A lord collects because he is behind on the Count, not because he is cruel. A lo
 
 ## Wives and stock
 
-- **Wives** are married, usually Pledged, and live under the house's roof. Their children are legitimate and bear the house's heirs.
-- **Stock** are Collared and held by a lord to meet his Count. They live on his land, and their children are commoners, not heirs. Retainers father them.
+- **Wives** are married, usually Pledged, and live under the house's roof. Their children are legitimate and bear the house's heirs. Wives share their household's work: a commoner's or merchant's wives work beside him in the field, the shop or on the ship.
+- **Stock** are Collared and held by a lord to meet his Count. They live on his land, and their children are commoners, not heirs. Retainers father them. Between births they keep his house and yard. A carrying womb is worth gold, and no lord risks his stock on field or draught work.
 
 Having several beastkin wives is the baseline, not decadence. No man has more than five, the King included.
 

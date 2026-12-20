@@ -24,7 +24,7 @@ Ownership comes first. A person changes hands when they are paid for, and transf
 
 ## Rings of Binding
 
-Every transformation produces a ring. One ring for each Bound beastkin, and it cannot be destroyed.
+Every transformation produces a ring, and so does a Touched binding a born beastkin. Nothing else makes one. One ring for each Bound beastkin, and it cannot be destroyed.
 
 - **The ring must be worn** to work. Holders wear theirs always, because a ring taken off can be stolen.
 - **The wearer can compel the beastkin**, and the ring gently inclines the beastkin to feel warmly toward whoever holds it.
