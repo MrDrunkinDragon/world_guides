@@ -7,7 +7,7 @@ nav_order: 8
 
 Monsters cost holdings people, and a holding that loses people cannot meet its Count. So lords pay the Wardens.
 
-The Wardens are a chartered guild. They clear roads, cull the Spill, escort trade, and hire anyone who can fight. Their chapter-house is in Verenthal, and their wardholds guard the Scar roads: **Greywatch** on the Lantern Road and **Fellwatch** on the High Road.
+The Wardens are a chartered guild. They clear roads, cull the Spill, escort trade, and hire anyone who can fight. Their chapter-house is in Verenthal, and their wardholds guard the Scar roads: **Greywatch** on the Lantern Road and **Fellwatch** on the High Road. Every wardhold keeps a Pledged Touched.
 
 ## The one open door
 
