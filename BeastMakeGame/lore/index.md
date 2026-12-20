@@ -16,11 +16,11 @@ This world was lovingly crafted for open exploration. Its foundations interlock,
 
 ---
 
-## Tonight, a dying realm prices you: as yourself, or as a collared womb.
+The Vael Reach is dying. For over a century, almost no children have been born. The answer the realm found is the Touched, who can turn a human into a beastkin: fertile, healed, younger.
 
-A hundred years ago, human women stopped bearing children. Sixty years ago, the Scar tore open the heart of the realm, spilling monsters and the Touched, the only ones who can remake a person into a beast girl. The Temple counts every birth, for every birth feeds the hearth, and the Crown takes land and more from any lord who falls short. Noble houses trade their sons and daughters like coin. The Scar spills onto the roads, and the Wardens hire anyone who can fight it back. Every man still standing was kept, because someone judged him worth more as he is.
+You are twenty-one. Tonight is your Feast Day, the night the realm decides what you're worth. Letters arrive. Offers, petitions, debts come due. Some want to buy you. Some want you to buy. Stay human, or become a beastkin bound to whoever holds your ring.
 
-**Be kept, be spent, or become the one holding the leash.**
+Play a lord's heir, a Temple orphan, a merchant's daughter, a stranger off the road, or build your own.
 
 Lovingly built, and tested across more than 6,000 turns of play.
 

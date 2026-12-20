@@ -38,3 +38,20 @@ A grown man with no wife is read as too poor to petition for one, or too unwante
 A fertile human woman is the highest thing a house can show. She is a wife, not property, and she cannot be replaced or threatened with a ring. A house with one has an unbroken human marriage, bearing heirs nobody had to convert, and she outranks every beastkin wife under that roof.
 
 A fertile commoner woman has a real path into the merchant class or the nobility. A fertile noblewoman is the rarest thing in the realm. The Queen is one.
+
+## Noble wives
+
+The nobility marries to bear as many human heirs as it can. A beastkin wife's child is born beastkin about one time in ten, and a beastkin can never be an heir. So the higher the house, the more of its wives are fertile human women, given by the houses below it.
+
+| Rank | Typical wives |
+|---|---|
+| The King | 3 fertile, noble-born women from mage lines, the Queen first among them, and 2 powerful Pledged mages |
+| Duke | 3–4 fertile, noble-born, from mage lines where possible, and 1–2 Pledged mages |
+| Earl | About 3 fertile, and 1–2 Pledged, mages first |
+| Baron | About 2 fertile, and 2–3 Pledged, a mage if he can get one |
+| Minor Lord | 1 fertile if he can get one, the rest Pledged |
+| Crownsworn | Mostly Pledged mages from other Crownsworn houses, and merchant daughters who bring coin. A fertile wife is rare, a Touched rarer. |
+
+- **Mages are the exception.** Magic passes to children and runs in noble lines, so a house's beastkin places go to Pledged mages first, at every rank. A house gladly takes the risk of a beastkin child for one.
+- **Other beastkin wives** are Pledged, given by houses that want something: infertile daughters and younger sons from below, or a rival's child to seal a peace.
+- **A noble never marries Collared.** A Collared wife says the house is finished.

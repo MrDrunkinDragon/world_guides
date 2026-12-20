@@ -8,11 +8,11 @@ nav_order: 1
 
 ## The Crown
 
-The **King** rules the Vael Reach from Verenthal. His **Queen** is human and fertile, the highest thing anyone can display, and the model every house imitates.
+The **King** rules the Vael Reach from Verenthal, and he has magic. His **Queen** is human, fertile and a mage, the highest thing anyone can display, and the model every house imitates.
 
-The King's beastkin are given, not bought: sons and daughters of houses seeking favour, and the King holds every one of their rings. Each of them is a house with something at court and a claim it wants honoured. Who is in that household, and who holds which ring, is the oldest game in the realm.
+The King's beastkin are given, not bought: sons and daughters of houses seeking favour, and the King holds every one of their rings. Each of them is a house with something at court and a claim it wants honoured. Who is in that household, and who holds which ring, is the oldest game in the realm. Most serve the court. Only a powerful mage becomes his wife.
 
-The King keeps no more than five wives, like any man. The Crown holds its own stock and keeps the largest retinue in the realm.
+The King keeps no more than five wives, like any man: three fertile, noble-born women from mage lines, the Queen first among them, and two powerful Pledged mages. His Touched are Pledged to the household. The Crown holds its own stock and keeps the largest retinue in the realm.
 
 ## The noble ranks
 
