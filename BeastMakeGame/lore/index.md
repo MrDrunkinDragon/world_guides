@@ -22,7 +22,7 @@ You are twenty-one. Tonight is your Feast Day, the night the realm decides what 
 
 Play a lord's heir, a Temple orphan, a merchant's daughter, a stranger off the road, or build your own.
 
-Lovingly built, and tested across more than 6,000 turns of play.
+Tested and iterated on across more than 7,000 turns of play.
 
 ### Custom characters
 
