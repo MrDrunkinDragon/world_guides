@@ -29,16 +29,16 @@ A ring is collateral over people who have no family or house to answer for them.
 These are the realm's habits, not a ledger. Circumstance, debt and luck move people up and down.
 
 - **No one under 21** is eligible.
-- **Fertile human women are never bound.** Not orphans, not criminals, not debtors, not women past bearing age. The one exception is a woman who has borne all she can and joins the Temple.
-- **Infertile women are almost always bound**, at every station, and always if they marry. Their standing decides the terms, not whether.
-- **Heirs**, the first and second sons of a skilled house or higher, are almost never bound.
+- **Fertile human women are never transformed.** Not orphans, not criminals, not debtors, not women past bearing age. The one exception is a woman who has borne all she can and joins the Temple.
+- **Infertile women are almost always transformed**, at every station, and always if they marry. Their standing decides the terms, not whether.
+- **Heirs**, the first and second sons of a skilled house or higher, are almost never transformed.
 - **Orphans and the unskilled** are usually Collared.
 - **Younger sons, spares and infertile daughters** of houses are usually Pledged, bargained between houses.
-- **Crownsworn spare sons** who carry the house's gift are kept, and most are Chartered into service instead. Binding one takes debt or disgrace.
+- **Crownsworn spare sons** who carry the house's gift are kept, and most are Chartered into service instead. Transforming one takes debt or disgrace.
 - **Common-born mages and Touched** are Pledged on good terms.
 - **Active Wardens and serving retainers** are Chartered while they serve.
 - **Merchants and nobles** receive offers, not petitions. A petition against them only comes through debt.
-- **Criminals** who cannot pay their fines are held until someone pays the debt or buys them, and the buyer does the binding. A sentence overrides station.
+- **Criminals** who cannot pay their fines are held until someone pays the debt or buys them, and the buyer has them transformed. A sentence overrides station.
 
 Eligible is not the same as taken. No one is transformed to work: transformation costs gold, and work earns copper. Gold buys a womb, a skill kept, or a bond. A lord converts what his Count needs, and many unskilled men are kept as labour.
 

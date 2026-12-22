@@ -25,7 +25,7 @@ An active Warden, a ranked Warden or a trainer is Chartered, and the charter is 
 - For a Warden of commoner birth or above, it is a hard wall. They cannot be petitioned.
 - For anyone else it is softer. It makes them expensive to collect, so a lord usually takes coin instead, though a desperate lord still can.
 
-When a Warden is crippled or ages out, the shield drops and their station decides what comes next. The critically wounded are bound by the Wardens to keep serving, or bought as beastkin warriors.
+When a Warden is crippled or ages out, the shield drops and their station decides what comes next. The critically wounded are transformed by the Wardens to keep serving, or bought as beastkin warriors.
 
 ## Beastkin muscle
 

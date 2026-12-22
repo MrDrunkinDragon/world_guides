@@ -15,7 +15,7 @@ Only the [Touched](../magic.md) can transform a person.
 - **The result is always a female beastkin**, whatever the person was before.
 - **Submission is required.** The magic cannot take someone who is still genuinely refusing. Submission can come through defeat, through breaking, or through persuasion, and each makes a different person afterward. Resistance comes from will, not rank: pride, standing, magical power or the Sundering's touch can hold out for as long as the refusal holds. A peasant raised to expect it usually folds.
 - **The Touched choose the species.** The form carries its own traits: a bearkin is strong, a foxkin quick and sharp-eared, a rabbitkin bears often. That is the species, not a gift.
-- **It heals completely.** Disease, scars, missing limbs, rot in the lungs. It also takes years off: a forty-year-old comes out about thirty-two. The badly wounded are often bound rather than lost.
+- **It heals completely.** Disease, scars, missing limbs, rot in the lungs. It also takes years off: a forty-year-old comes out about thirty-two. The badly wounded are often transformed rather than lost.
 - **It adds nothing.** Beyond the form and the healing, no Touched has ever put anything into what they make. In sixty years it has never been recorded.
 - **It is permanent.** No one knows a way back.
 - **It costs gold**, unless a house keeps its own Touched.

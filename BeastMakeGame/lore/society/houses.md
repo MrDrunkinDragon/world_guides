@@ -8,12 +8,12 @@ nav_order: 3
 
 ## Heirs
 
-The heirs of any house, skilled commoner, merchant or noble, are its first and second sons. They are almost never bound. An heir is not petitioned unless the house is in debt, and taking an heir means taking the house: a last resort, and rarer the higher the house.
+The heirs of any house, skilled commoner, merchant or noble, are its first and second sons. They are almost never transformed. An heir is not petitioned unless the house is in debt, and taking an heir means taking the house: a last resort, and rarer the higher the house.
 
 A daughter is heir only when the house has no sons.
 
 - An **infertile** daughter heir marries Pledged, and her husband absorbs the house.
-- A **fertile** daughter heir is never bound. She chooses her husband, keeps the house or lets it be absorbed, and largely sets the terms. She runs it until a child comes of age, or until she remarries.
+- A **fertile** daughter heir is never transformed. She chooses her husband, keeps the house or lets it be absorbed, and largely sets the terms. She runs it until a child comes of age, or until she remarries.
 
 A woman can run a house once she has children.
 
@@ -33,4 +33,4 @@ A house meeting its Count gets no pressure from the Crown. Rivals still send off
 
 ## The disowned
 
-Bastards are effectively not a thing. A disowned noble counts as a skilled commoner with a stain on him: any terms he gets will bind him, and the Wardens are the usual way out.
+Bastards are effectively not a thing. A disowned noble counts as a skilled commoner with a stain on him: any terms he gets mean transformation, and the Wardens are the usual way out.
