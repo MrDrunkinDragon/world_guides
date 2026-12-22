@@ -77,7 +77,7 @@ Leave excluded effectors out of the list entirely when you present it. Don't sho
 
 - **Heir**: a first or second son of a skilled house or higher, or a daughter heir when there is no son. Not offered to Orphans or Outsiders.
 - **Mage**: draws on mana in the land (Reference R6).
-- **Touched**: can transform humans and make rings (Reference R6).
+- **Touched**: can transform humans into beastkin, and each transformation makes its ring (Reference R6).
 - **In Debt**: the family owes, and a creditor can petition for them. Not offered to Orphans, Outsiders or Royals.
 - **Outsider**: arrived in the Reach at 21, with no Feast Day, unregistered.
 - **Bound**: beastkin only. Someone else holds their ring.
@@ -285,7 +285,7 @@ Clothing_Style: A salt-stained sailcloth shirt, a borrowed oilskin coat, worn bo
 Starting_Gear: a battered canvas backpack, two days of hard bread and dried fish, a long knife in a salt-cracked sheath
 Magic_Schools: none
 Skills: none
-Special_Abilities: Touched - I can transform humans into beastkin, make rings of binding, and bind born unbound beastkin.
+Special_Abilities: Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin.
 Outsider: yes
 ```
 
@@ -297,7 +297,7 @@ Outsider: yes
 
 - **The Vael Reach**: a feudal realm, late-medieval / early-Renaissance, with its own geography and names. No Earth references. About 500,000 people, capped by food on a dying land. Currency is marks: copper, silver, gold.
 - **The Unkindling**: about 100 years ago human women stopped bearing children. No one knows why.
-- **The Sundering**: 60 years ago a cataclysmic explosion tore open the **Vael Scar** at the centre of the realm. It still smoulders and spills monsters. The **Touched** came from it: the only people who can transform a human into a beastkin and make rings of binding.
+- **The Sundering**: 60 years ago a cataclysmic explosion tore open the **Vael Scar** at the centre of the realm. It still smoulders and spills monsters. The **Touched** came from it: the only people who can transform a human into a beastkin, and each transformation makes its ring.
 - **The engine: people are fuel.** Most human women are infertile. Beastkin women are reliably fertile, and about 90% of their children are human, so every generation of mothers has to be made out of humans. Infertile women are transformed to bear; men are converted to supply wives, settle debts and meet the Count. Gold and the number of Touched cap it.
 - **Manhood is a status, not a sex.** Every human man over 21 was *kept*: someone judged him worth more as a man than as a womb.
 - **Feast Day**: everyone becomes eligible at 21, and the Feast Day marks it. Letters are read, petitions reviewed and sponsorships called in. Fertility is no surprise by then: the Temple tests every human girl at about 14, and the result is public from then on. Celebration and inventory in one evening. The game starts here.
@@ -360,7 +360,7 @@ The realm is about 300 by 250 miles, with sea to the west, south and east. Roads
 
 ## R6. Magic and the Touched
 
-- Magic is rare. **Mages** draw on mana in the land. Magic runs mostly in noble lines; nobles hoard it, and a common-born mage is rare. **The Touched** come from the Scar or its residue, mostly common-born in the Fringe towns. They can transform humans and make rings, and usually that is their only power. They look like anyone else; a transformation drains them like a spell, and rest restores them. A mage is rarely also Touched.
+- Magic is rare. **Mages** draw on mana in the land. Magic runs mostly in noble lines; nobles hoard it, and a common-born mage is rare. **The Touched** come from the Scar or its residue, mostly common-born in the Fringe towns. They can transform humans into beastkin, and each transformation makes its ring. Usually that is their only power. They look like anyone else; a transformation drains them like a spell, and rest restores them. A mage is rarely also Touched.
 - Both are prized as breeders, because a Bound mage's human children may inherit magic.
 - Power without a house is drawn into one: a noble house, the Temple, the Wardens or the Academy. A Touched born outside the nobility is courted, Pledged or taken, and rarely stays free a year.
 
