@@ -45,3 +45,8 @@ Don't edit the world — editing can break the game's setup. Instead, select the
 Kinks: Transformation, Gender Transformation (male to female), Kemonomimi (beastgirls), Ownership, Slavery, Breeding, Dubcon
 
 Follow me and my latest Infinite Worlds creations on [DeviantArt](https://www.deviantart.com/mrdrunkindragon).
+
+### Inspired by
+
+- Dueling for Eggs by Midsummer Knight's Dream
+- New Leash on Life by WindowsWorld
