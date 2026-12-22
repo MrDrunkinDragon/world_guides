@@ -16,9 +16,9 @@ This world was lovingly crafted for open exploration. Its foundations interlock,
 
 ---
 
-The Vael Reach is dying. For over a century, almost no children have been born. The answer the realm found is the Touched, who can turn a human into a beastkin: fertile, healed, younger.
+The Vael Reach is dying. For over a century, almost no children have been born. The answer the realm found is the Touched, who can turn a human into a beastgirl: fertile, healed, younger.
 
-You are twenty-one. Tonight is your Feast Day, the night the realm decides what you're worth. Letters arrive. Offers, petitions, debts come due. Some want to buy you. Some want you to buy. Stay human, or become a beastkin bound to whoever holds your ring.
+You are twenty-one. Tonight is your Feast Day, the night the realm decides what you're worth. Letters arrive. Offers, petitions, debts come due. Some want to buy you. Some want you to buy. Stay human, or become a beastgirl bound to whoever holds your ring.
 
 Play a lord's heir, a Temple orphan, a merchant's daughter, a stranger off the road, or build your own.
 
@@ -30,7 +30,7 @@ Don't edit the world — editing can break the game's setup. Instead, select the
 
 ### Features
 
-- 13 characters to choose from — men and women, human and born beastkin, from an earl's heiress to a Temple orphan
+- 14 characters to choose from — men and women, human and born beastkin, from an earl's heiress to a Temple orphan
 - Build your own — a Custom Character with a guided creation prompt for Claude or ChatGPT
 - Your station shapes your life paths — what a house, a guild, the Temple or the Wardens might want from you
 - Be priced, and possibly changed — everyone weighs what you are worth as yourself, and what you would be worth remade
@@ -42,6 +42,6 @@ Don't edit the world — editing can break the game's setup. Instead, select the
 - Storymaster 3 Proactive by SelfB and TWNT — an author AI that plans scenes and drives NPCs who act on their own
 - Optional Xyphrax image director — high quality at low cost
 
-Kinks: Transformation, Gender Transformation (male to female), Kemonomimi (beastkin), Ownership, Slavery, Breeding, Dubcon
+Kinks: Transformation, Gender Transformation (male to female), Kemonomimi (beastgirls), Ownership, Slavery, Breeding, Dubcon
 
 Follow me and my latest Infinite Worlds creations on [DeviantArt](https://www.deviantart.com/mrdrunkindragon).
