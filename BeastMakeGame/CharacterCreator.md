@@ -321,7 +321,7 @@ Outsider: yes
 | Skilled Commoner | Farmers, smiths, weavers, scribes, sellswords, midwives. Crafts are hoarded inside the family. Guilds hold what power commoners have. | Heirs kept. Younger sons married off or sold. A valuable skill means Chartered. Commoners petition their lord for a wife. | 15 |
 | Unskilled Commoner | No trade, general labour. The first to be collected. | Collared if taken. Many men are kept as labour. | 15 |
 | Orphan | No family and no legal standing. Raised by the Temple and sold at 21 for silver. | Usually Collared. Skill, magic or martial prowess means Pledged. Magical promise means the Academy. | 15 |
-| Disowned noble | Counts as a skilled commoner with a stigma. | Any terms they get bind them. The Wardens are the usual way out. | 15 |
+| Disowned noble | Counts as a skilled commoner with a stigma. | Any terms they get mean transformation. The Wardens are the usual way out. | 15 |
 
 **Retainers** are men in a house's service: men-at-arms, guards, stewards, huntsmen. They are Chartered while they serve and breed the lord's stock. A third son who trains as a warrior often ends up one. A mage son serves his own house.
 
