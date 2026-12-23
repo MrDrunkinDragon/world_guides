@@ -13,7 +13,7 @@ Mages draw on mana in the land. Most have one school of magic, and a few have tw
 
 | Rarity | Schools |
 |---|---|
-| Common | **Elemental**: fire, ice, lightning, earth, water, wind |
+| Common | Fire, Ice, Lightning, Earth, Water, Wind |
 | Uncommon | **Healing**, **Shadow**, **Arcane**, **Illusion**, **Poison** |
 | Extremely rare | **Spatial**; **Divine**, which generally falls under Temple authority |
 | Theoretical, never recorded | **Gravity / Void** |

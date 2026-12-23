@@ -115,7 +115,6 @@ Skip this step for a character with no magic (Magic 0, schools "none").
 
 - **Lore-friendly:** Magic is 0, 2, 3, 4 or 5. A mage's schools follow the level: 2 = one school, 3 = two, 4 = three, 5 = a powerful mage with no limit. The Touched are Magic 2–4 with no school, unless they are also a mage.
 - Most mages have one school and a few have two. Three is extremely rare, about ten in the land.
-- Elemental must name its element, e.g. Elemental (Fire).
 - Any of it can be **hidden**. If the player wants more, give it to them.
 
 Schools are listed in Reference R6.
@@ -365,7 +364,7 @@ The realm is about 300 by 250 miles, with sea to the west, south and east. Roads
 - Power without a house is drawn into one: a noble house, the Temple, the Wardens or the Academy. A Touched born outside the nobility is courted, Pledged or taken, and rarely stays free a year.
 
 **Schools**
-- Common: Elemental (fire, ice, lightning, earth, water, wind).
+- Common: Fire, Ice, Lightning, Earth, Water, Wind.
 - Uncommon: Healing, Shadow, Arcane, Illusion, Poison.
 - Extremely rare: Spatial; Divine, which generally falls under Temple authority.
 - Theoretical, never recorded: Gravity / Void.
