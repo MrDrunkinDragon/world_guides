@@ -94,16 +94,40 @@ Select **3 paths** from Reference R7 that fit the choices so far and present the
 
 **Who acts.** Offers and petitions usually go to, or come from, the **head of the household**: normally the father, sometimes the mother (a widow, or a fertile heiress running her house). The character acts for themselves only when nobody stands over them: a fertile heiress choosing her husband, an orphan running to the Wardens, a disowned son. For orphans it is the Temple. For the unskilled, the lord, the Crown or a creditor does the collecting, but the deal is still with the family: the father or head of the house receives the compensation.
 
-All the paths go on one Character Data line, separated by "; ". Examples from the game:
+The paths go in Character Data as a list: `Life_Paths:` on its own line, then one path per line, each starting with two spaces and a dash. Examples from the game:
 
 - **Corin Ashby** (a baron's third son, a mage):
-  `Life_Paths: Retainer - his father keeps him in sworn service as a retainer of his own house, Chartered with no ring, breeding the lord's stock; Academy - his fire is noticed, and if he is the house's only mage it keeps him Chartered and may raise him toward heir, otherwise it sponsors his training to sell him well; Arranged alliance - a stronger house offers gold or a betrothal for him, which means he is Pledged and transformed to marry into it; Martial prowess - a Warden captain or a march lord offers a charter for his sword and horse, no ring while he serves`
+  ```
+  Life_Paths:
+    - Retainer - his father keeps him in sworn service as a retainer of his own house, Chartered with no ring, breeding the lord's stock
+    - Academy - his fire is noticed, and if he is the house's only mage it keeps him Chartered and may raise him toward heir, otherwise it sponsors his training to sell him well
+    - Arranged alliance - a stronger house offers gold or a betrothal for him, which means he is Pledged and transformed to marry into it
+    - Martial prowess - a Warden captain or a march lord offers a charter for his sword and horse, no ring while he serves
+  ```
 - **Mira Callow** (a Greater Merchant's infertile daughter):
-  `Life_Paths: Offered, not petitioned - houses send offers to Osric Callow for her, gold and alliances for the Callow house, never petitions; Infertile woman's marriage - any marriage means she is Pledged and transformed, so the Terms of Binding are the real bargain; Pledged on terms - she can negotiate who holds her ring, whether she can be resold, her trade rights and what her children are owed; Academy - her arcane and water magic interest the Academy, and a sponsor would want her Pledged on good terms`
+  ```
+  Life_Paths:
+    - Offered, not petitioned - houses send offers to Osric Callow for her, gold and alliances for the Callow house, never petitions
+    - Infertile woman's marriage - any marriage means she is Pledged and transformed, so the Terms of Binding are the real bargain
+    - Pledged on terms - she can negotiate who holds her ring, whether she can be resold, her trade rights and what her children are owed
+    - Academy - her arcane and water magic interest the Academy, and a sponsor would want her Pledged on good terms
+  ```
 - **Tamsin Reed** (an unskilled son in debt):
-  `Life_Paths: Family debt - the grain factor petitions to collect him against his father's debt, and he is held until he is sold, redeemed, or transformed by his buyer; Taken for the Count - Lord Dray is short on his Count to Baron Vane, and an unskilled son is the cheapest way to meet it, Collared; Wardens - if he runs, the Wardens take him, and while he fights he holds a charter, no ring, and no petition can reach him; Collared at 21 - unskilled and in debt, he can be sold for silver with no terms`
+  ```
+  Life_Paths:
+    - Family debt - the grain factor petitions to collect him against his father's debt, and he is held until he is sold, redeemed, or transformed by his buyer
+    - Taken for the Count - Lord Dray is short on his Count to Baron Vane, and an unskilled son is the cheapest way to meet it, Collared
+    - Wardens - if he runs, the Wardens take him, and while he fights he holds a charter, no ring, and no petition can reach him
+    - Collared at 21 - unskilled and in debt, he can be sold for silver with no terms
+  ```
 - **Sera** (an orphan mage):
-  `Life_Paths: Collared at 21 - the Temple sells her for silver to whoever paid its fee, with no terms; Academy - an Academy master or a noble sponsor has heard of her illusions and claims her, Pledged on good terms and transformed; Temple - the Sisters who raised her offer to keep her as one of them, transformed, the Temple holding her ring; Wardens - if she runs, the Wardens take orphans who can be useful, Pledged, and her shadows are useful`
+  ```
+  Life_Paths:
+    - Collared at 21 - the Temple sells her for silver to whoever paid its fee, with no terms
+    - Academy - an Academy master or a noble sponsor has heard of her illusions and claims her, Pledged on good terms and transformed
+    - Temple - the Sisters who raised her offer to keep her as one of them, transformed, the Temple holding her ring
+    - Wardens - if she runs, the Wardens take orphans who can be useful, Pledged, and her shadows are useful
+  ```
 
 ## Step 6 — How They See It
 
@@ -170,7 +194,9 @@ Character Data:
 Sex: [Male or Female]
 Body: [body]
 Clothing_Style: [clothing style]
-Life_Paths: [detailed paths, separated by "; "; leave this line out for an Outsider]
+Life_Paths:
+  - [one detailed path per line, each with its own dash; leave Life_Paths out entirely for an Outsider]
+  - [next path]
 Starting_Gear: [Outsiders only - clothing, a backpack, some food, and a weapon or armour; otherwise leave this line out]
 Magic_Schools: [schools, or none]
 Skills: [skills, or none]
@@ -206,7 +232,7 @@ Leave out stats, skills, magic and appearance: Character Data carries those.
 
 ### Character Data Rules
 
-- One line per key, `Key: value`. Never use a block or multi-line value.
+- One line per key, `Key: value`. Never use a block or multi-line value. The one exception is Life_Paths, which is a list with one path per line.
 - Never put ": " inside a value. Use " - " instead.
 - Sex is **Male** or **Female** alone. Fertility and beastkin go in the Description and Body.
 - Include Special_Abilities only if they have one.
@@ -267,7 +293,10 @@ The first son of Hal Venn, master smith of Brackenfell, in the dukedom of Graven
 Sex: Male
 Body: Tall and broad-shouldered, heavy forearms, hands speckled with old burn scars. Fair skin reddened by the forge, close-cropped sandy-brown hair, short beard, grey eyes.
 Clothing_Style: Leather apron over an undyed linen shirt with the sleeves rolled, wool trousers, heavy boots. For the Feast, a brown wool doublet tight across the shoulders.
-Life_Paths: Petitioning for a wife - he and his father petition Baron Haskett for a beastkin wife, because a commoner cannot buy one and his lord must grant it; Guild - the Gravenholt smiths review his masterpiece for his master's letter, and they want their fee; Arranged alliance - another skilled family seeks a tie to the Venn forge and asks Baron Haskett to grant Aldric their infertile daughter, Pledged and transformed, as his wife
+Life_Paths:
+  - Petitioning for a wife - he and his father petition Baron Haskett for a beastkin wife, because a commoner cannot buy one and his lord must grant it
+  - Guild - the Gravenholt smiths review his masterpiece for his master's letter, and they want their fee
+  - Arranged alliance - another skilled family seeks a tie to the Venn forge and asks Baron Haskett to grant Aldric their infertile daughter, Pledged and transformed, as his wife
 Magic_Schools: none
 Skills: Smithing
 ```
