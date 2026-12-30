@@ -213,7 +213,9 @@ Life_Paths:
 Starting_Gear: [Outsiders only - clothing, a backpack, some food, and a weapon or armour; otherwise leave this line out]
 Magic_Schools: [schools, or none]
 Skills: [skills, or none]
-Special_Abilities: [only if they have any; otherwise leave this line out]
+Special_Abilities:
+  - [one ability per line, each with its own dash; leave Special_Abilities out entirely if they have none]
+  - [next ability]
 Relationships: [only if they set any; otherwise leave this line out]
 Outsider: [yes, only if they arrived at 21; otherwise leave this line out]
 ```
@@ -246,7 +248,7 @@ Leave out stats, skills, magic and appearance: Character Data carries those. The
 
 ### Character Data Rules
 
-- One line per key, `Key: value`. Never use a block or multi-line value. The one exception is Life_Paths, which is a list with one path per line.
+- One line per key, `Key: value`. Never use a block or multi-line value. The exceptions are Life_Paths and Special_Abilities, which are lists: the key on its own line, then one entry per line, each starting with two spaces and a dash. A single entry is still written as a list.
 - Never put ": " inside a value. Use " - " instead.
 - Sex is **Male** or **Female** alone. Fertility and beastkin go in the Description and Body.
 - Include Special_Abilities only if they have one.
@@ -327,7 +329,8 @@ Clothing_Style: A salt-stained sailcloth shirt, a borrowed oilskin coat, worn bo
 Starting_Gear: a battered canvas backpack, two days of hard bread and dried fish, a long knife in a salt-cracked sheath
 Magic_Schools: none
 Skills: none
-Special_Abilities: Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin.
+Special_Abilities:
+  - Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin.
 Outsider: yes
 ```
 
