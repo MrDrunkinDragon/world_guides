@@ -82,6 +82,12 @@ Leave excluded effectors out of the list entirely when you present it. Don't sho
 - **Outsider**: arrived in the Reach at 21, with no Feast Day, unregistered.
 - **Bound**: beastkin only. Someone else holds their ring.
 
+**If they are Touched, settle whether it is hidden or known.** Always ask, and present both as equal choices. If the player says "you pick," pick the one that fits the character. Never assume hidden.
+- **Hidden**: nobody has noticed, or only someone they trust. The world treats them by their station alone, so a hidden Touched orphan still faces the collar, and the secret can come out. Settle who knows, if anyone, and how they keep it quiet.
+- **Known**: the Touch was detected early and is on the Temple's record, so the people with power know of it. Settle when it was found, who found it, and which houses or institutions want a Touched. Nothing has been offered, signed or taken: no human is Collared, Pledged, Chartered or transformed before 21, so the first offers come at the Feast Day.
+
+Carry the answer into the life paths (Step 5), Special_Abilities (Step 9) and the Description (Step 12). An Outsider has only just arrived, so nobody in the Reach knows yet: skip the question for them. For someone who is both Touched and a mage, settle the Touch and the magic separately, because one can be known while the other is hidden.
+
 **Then birth order, always.** Only after the effectors are chosen: for any son or daughter of a skilled house or higher, settle their birth order (first son, third son, second daughter, only daughter...) and whether they are the heir, even if the player didn't pick Heir. A son who isn't the heir is a third son or later, unless the player says otherwise.
 
 ## Step 5 — Life Paths
@@ -93,6 +99,10 @@ Select **3 paths** from Reference R7 that fit the choices so far and present the
 **Write each path out in detail**, not just its name: the path name, then " - ", then who acts, what they offer or ask, and what the terms mean for the character (Chartered with no ring, Pledged and transformed, Collared, held until sold, and so on). Name real people from the character's setup.
 
 **Who acts.** Offers and petitions usually go to, or come from, the **head of the household**: normally the father, sometimes the mother (a widow, or a fertile heiress running her house). The character acts for themselves only when nobody stands over them: a fertile heiress choosing her husband, an orphan running to the Wardens, a disowned son. For orphans it is the Temple. For the unskilled, the lord, the Crown or a creditor does the collecting, but the deal is still with the family: the father or head of the house receives the compensation.
+
+**A Touched character's paths follow Step 4.**
+- **Hidden**: the offers are the ones their station would bring anyway, and nobody mentions the Touch. Make one path the risk of it coming out, e.g. `Touched discovered - a Sister has begun to suspect what he is, and if she is right the Temple claims him before the houses hear of it, Pledged on good terms and transformed`.
+- **Known**: most of the offers are for the Touch itself, and they compete: a noble house, the Temple, the Wardens, the Academy. The terms follow their birth (Reference R6), e.g. `Touched courted - Baron Haskett has no Touched of his own and offers her father gold for her, Pledged on good terms and transformed`. Never use "Touched discovered" here.
 
 The paths go in Character Data as a list: `Life_Paths:` on its own line, then one path per line, each starting with two spaces and a dash. Examples from the game:
 
@@ -139,7 +149,7 @@ Skip this step for a character with no magic (Magic 0, schools "none").
 
 - **Lore-friendly:** Magic is 0, 2, 3, 4 or 5. A mage's schools follow the level: 2 = one school, 3 = two, 4 = three, 5 = a powerful mage with no limit. The Touched are Magic 2–4 with no school, unless they are also a mage.
 - Most mages have one school and a few have two. Three is extremely rare, about ten in the land.
-- Any of it can be **hidden**. If the player wants more, give it to them.
+- Any of it can be **hidden** or **known**. The Touch was settled in Step 4. If the player wants more, give it to them.
 
 Schools are listed in Reference R6.
 
@@ -156,6 +166,9 @@ Explain the six stats, willpower and supporting stats (Reference R9) briefly, so
 
 - **Skills**: their trades and learned skills, comma-separated, or none. They should fit the station: an unskilled commoner usually has none, a skilled commoner has the family trade, a noble might have swordsmanship, horsemanship or estate stewardship.
 - **Special Abilities**: anything beyond trade and magic, such as being Touched. Leave it out if they have none. Anything goes, including hidden or unprecedented powers. Note once that in the lore, transformation and the Touched never add anything, so an ability that does would be unprecedented.
+  - A **hidden** Touch: `Hidden Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin. No one knows.` Name anyone who does know.
+  - A **known** Touch: `Known Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin. The Temple found it years ago and put it on record, and Baron Haskett wants a Touched for his house.` Use who found it and who wants a Touched from Step 4.
+  - An Outsider's Touch: `Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin.`
 
 ## Step 10 — Personality, Body and Clothing
 
@@ -176,7 +189,7 @@ Tell the player this step is optional. If they skip it, the game generates their
 
 ## Step 12 — Final Output
 
-Show a short summary for the player to confirm. **Check before output:** no In Debt on an Orphan, Outsider or Royal; no Heir on an Orphan or Outsider; no Bound on a human. If one slipped in, remove it and tell the player. Also: a son or daughter of a skilled house or higher must have their birth order and heir status stated in the Description's origin line ("The third son of...", "The elder daughter and heir of..."). If it isn't settled yet, settle it now. Then output exactly this, each field in its own code block:
+Show a short summary for the player to confirm. **Check before output:** no In Debt on an Orphan, Outsider or Royal; no Heir on an Orphan or Outsider; no Bound on a human. If one slipped in, remove it and tell the player. Also: a son or daughter of a skilled house or higher must have their birth order and heir status stated in the Description's origin line ("The third son of...", "The elder daughter and heir of..."). If it isn't settled yet, settle it now. A Touched character must be hidden or known, and the Description, Life_Paths and Special_Abilities must all agree on which. An Outsider's Description says that nobody in the Reach knows yet. Then output exactly this, each field in its own code block:
 
 ````
 Name:
@@ -227,8 +240,9 @@ Would you like me to write an image prompt for your portrait? (yes / no)
 2. **Sex**, as a short sentence: "Male." "Female, fertile." "Female, infertile." "Female beastkin, born." "Male beastkin, born."
 3. **Personality**: 3–4 traits in one sentence, then their humour in a short sentence: how they use it to deal with the world.
 4. **The hook**: one or two sentences on what they know about their place, what they want, and how they see the ring (Step 6), in their own terms.
+5. **The Touch**, only if they are Touched: one sentence saying whether it is hidden or known, and who knows. Examples: "He is Touched, and nobody knows it but his sister." "She is Touched, the Temple has had it on record for years, and three houses have sent offers for tonight." For an Outsider: "He is Touched, and nobody in the Reach knows it yet."
 
-Leave out stats, skills, magic and appearance: Character Data carries those.
+Leave out stats, skills, magic and appearance: Character Data carries those. The Touch is the exception. It must be in the Description, because the storyteller reads it there and needs to know from the start whether it is a secret.
 
 ### Character Data Rules
 
@@ -304,7 +318,7 @@ Skills: Smithing
 **Halden Crow** (Unskilled Commoner, Male, Halvaren, Outsider, Touched). Stats: Ferocity 4, Cunning 3, Restraint 3, Insight 3, Presence 2, Magic 2.
 
 ```
-Came into the Reach from outside it, at 21, landing near the salt town of Skerrow in the dukedom of Halvaren, under Baron Edrin Rooke. No Feast Day, no register; no ledger in the Reach has his name. Male. Guarded, hard and self-reliant. What humour he has is black and sparing, a single dry line when things are at their worst, said without a smile. He reads every kindness as a price not yet named, and the ring as the one thing he will not let them put on him.
+Came into the Reach from outside it, at 21, landing near the salt town of Skerrow in the dukedom of Halvaren, under Baron Edrin Rooke. No Feast Day, no register; no ledger in the Reach has his name. Male. Guarded, hard and self-reliant. What humour he has is black and sparing, a single dry line when things are at their worst, said without a smile. He reads every kindness as a price not yet named, and the ring as the one thing he will not let them put on him. He is Touched, and nobody in the Reach knows it yet.
 ```
 ```
 Sex: Male
@@ -390,6 +404,13 @@ The realm is about 300 by 250 miles, with sea to the west, south and east. Roads
 
 - Magic is rare. **Mages** draw on mana in the land. Magic runs mostly in noble lines; nobles hoard it, and a common-born mage is rare. **The Touched** come from the Scar or its residue, mostly common-born in the Fringe towns. They can transform humans into beastkin, and each transformation makes its ring. Usually that is their only power. They look like anyone else; a transformation drains them like a spell, and rest restores them. A mage is rarely also Touched.
 - Both are prized as breeders, because a Bound mage's human children may inherit magic.
+- **A known Touched** is on record from the day it is noticed, and the offers come at 21, never before. What they are offered follows their birth:
+  - Orphan or commoner: Pledged on good terms and transformed, with houses, the Temple, the Wardens and the Academy competing. For an orphan the Temple does the bargaining.
+  - Merchant: men Pledged or Chartered by standing; women likely Pledged.
+  - Noble: an asset their own house guards. Men Chartered, women likely Pledged.
+  - Fertile women are never transformed, so never Pledged: they are courted in marriage or Chartered.
+  - Bound beastkin: whoever holds their ring holds the use of their Touch, so the offers go to the holder.
+- **A hidden Touched** gets whatever their station gets, until someone finds out. Touched look like anyone else, so a secret can hold.
 - Power without a house is drawn into one: a noble house, the Temple, the Wardens or the Academy. A Touched born outside the nobility is courted, Pledged or taken, and rarely stays free a year.
 
 **Schools**
@@ -407,7 +428,7 @@ The realm is about 300 by 250 miles, with sea to the west, south and east. Roads
 
 **Institutions**: Academy (sponsored or claimed) · Wardens (charter or runaway) · Temple (orphan raised there, or a son or daughter offered for influence) · Retainer (a son serving a house) · Martial prowess (sworn service) · Guild (apprenticeship, master's letter, trade hall seat)
 
-**Power and secrets**: Touched discovered · Latent mage noticed tonight · Heir inheriting a Count deficit · Rival sibling for heirship · Cradle-bound, ring changing hands · Hidden unbound beastkin · Disowned noble (forced to commoner)
+**Power and secrets**: Touched discovered (hidden Touch only) · Touched courted (known Touch only) · Latent mage noticed tonight · Heir inheriting a Count deficit · Rival sibling for heirship · Cradle-bound, ring changing hands · Hidden unbound beastkin · Disowned noble (forced to commoner)
 
 ## R8. Transformation (or Ownership) Seen As
 
