@@ -169,7 +169,7 @@ Explain the six stats, willpower and supporting stats (Reference R9) briefly, so
   - A **hidden** Touch: `Hidden Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin. No one knows.` Name anyone who does know.
   - A **known** Touch: `Known Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin. The Temple found it years ago and put it on record, and Baron Haskett wants a Touched for his house.` Use who found it and who wants a Touched from Step 4.
   - An Outsider's Touch: `Touched - I can transform humans into beastkin, which makes their ring, and bind born unbound beastkin.`
-  - An optional idea, for inspiration: `The Goddess's Favour - the goddess finds me entertaining and loves me. She occasionally shows up in my dreams or talks to me internally, calls me [nickname], and can't wait to see what I do.` The player chooses what she calls them.
+  - An optional idea, for inspiration: `The Goddess's Favour - the goddess finds me entertaining and loves me. She talks to me internally and occasionally shows up in my dreams, calls me [nickname], and can't wait to see what I do.` The player chooses what she calls them.
     - **It requires Divine magic.** Divine can be a full school or still emerging, e.g. `Magic_Schools: Fire; Divine is emerging`. If the player wants the Favour without Divine, offer to add Divine, and adjust their Magic to match (Step 7).
 
 ## Step 10 — Personality, Body and Clothing
