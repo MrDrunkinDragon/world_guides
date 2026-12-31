@@ -38,7 +38,7 @@ Power without a house gets drawn into one: a noble house, the Temple, the Warden
 - **Merchant-born** men: Pledged or Chartered by standing. Women: likely Pledged.
 - **Noble-born** men: Chartered, because the house is the backing. Women: likely Pledged.
 - A mage sponsored by their own house is never Pledged.
-- A Touched of noble birth is an asset the house guards. A Touched born anywhere else is courted, Pledged or taken, and rarely stays free a year.
+- A Touched of noble birth is an asset the house guards. From 21, never before, a known Touched with no ring, charter or noble house is hunted: one offer, then capture by force, often the same day. They are taken alive, and rarely stay free a month.
 
 ## The Academy
 

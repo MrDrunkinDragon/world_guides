@@ -416,7 +416,7 @@ The realm is about 300 by 250 miles, with sea to the west, south and east. Roads
   - Fertile women are never transformed, so never Pledged: they are courted in marriage or Chartered.
   - Bound beastkin: whoever holds their ring holds the use of their Touch, so the offers go to the holder.
 - **A hidden Touched** gets whatever their station gets, until someone finds out. Touched look like anyone else, so a secret can hold.
-- Power without a house is drawn into one: a noble house, the Temple, the Wardens or the Academy. A Touched born outside the nobility is courted, Pledged or taken, and rarely stays free a year.
+- Power without a house is drawn into one: a noble house, the Temple, the Wardens or the Academy. From 21, never before, a known Touched with no ring, charter or noble house is hunted: one offer, then capture by force, often the same day. They are taken alive, and rarely stay free a month.
 
 **Schools**
 - Common: Fire, Ice, Lightning, Earth, Water, Wind.
